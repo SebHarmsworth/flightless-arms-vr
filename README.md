@@ -6,11 +6,12 @@ It's too windy to fly, so the gulls have gone to the pub. Play pool, play darts,
 
 **Play:** open https://sebharmsworth.github.io/flightless-arms-vr/ in your headset's browser and press Play in VR. It also plays on a phone, tablet or computer.
 
-- This is trial 0.4.
-- 8-ball and 501 for one to four people sharing one headset, or against the computer.
+- This is trial 0.5.
+- 8-ball and twelve darts games, from 501 and Cricket to Killer and Noughts and Crosses, for one to four people sharing one headset, or against the computer.
 - The pub tour has a hundred levels in ten rooms, each a little harder than the last.
 - Pool: move your hand to aim, hold the trigger to lock the line, draw back and push the cue through the white.
-- Darts: lift the dart in front of your eye, just under the target. Hold the trigger, draw back to your cheek, throw and let go.
+- Darts: lift the dart by your eye and point it at your target. Hold the trigger, draw back, throw and let go. Turn your wrist to steer.
+- Walk round the table with a thumbstick, or hold A or X, point where you want to stand and let go.
 - Settings has a gentler way to play both: point, hold and let go.
 - You never glide. The view goes dark for a moment and you're on the other side of the table.
 - B or Y opens the menu, with Quit VR just under it. Press a thumbstick in to mute.
